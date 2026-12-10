@@ -1,6 +1,6 @@
 <?xml version='1.0' encoding='utf-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="568" viewBox="0 0 1080 568" role="img" aria-labelledby="title desc">
-  <title id="title">Diego De Oliveira — developer terminal</title>
+  <title id="title">Diego — developer terminal</title>
   <desc id="desc">ASCII portrait of Diego’s avatar beside his development profile.</desc>
   <rect width="1080" height="568" rx="16" fill="#0d1117" />
   <rect x=".5" y=".5" width="1079" height="567" rx="16" fill="none" stroke="#30363d" />
@@ -3749,11 +3749,11 @@
     <text x="384.4136" y="531.5">#</text>
   </g>
   <g font-family="DejaVu Sans Mono,monospace" font-size="14">
-    <text x="503" y="100" fill="#e9b44c" font-size="20">diego@github</text>
-    <text x="503" y="128" fill="#8b949e" font-size="12">ST10473732-DIEGO</text>
+    <text x="503" y="100" fill="#e9b44c" font-size="20">deeayygoo@github</text>
+    <text x="503" y="128" fill="#8b949e" font-size="12">deeayygoo</text>
     <path d="M503 149H1030" stroke="#30363d" />
     <text x="503" y="181" fill="#e9b44c" font-size="14">Name.</text>
-    <text x="623" y="181" fill="#b6d8ef" font-size="14">Diego De Oliveira</text>
+    <text x="623" y="181" fill="#b6d8ef" font-size="14">Diego /text>
     <text x="503" y="208" fill="#e9b44c" font-size="14">Role.</text>
     <text x="623" y="208" fill="#b6d8ef" font-size="14">Software Engineer</text>
     <text x="503" y="235" fill="#e9b44c" font-size="14">Location.</text>
