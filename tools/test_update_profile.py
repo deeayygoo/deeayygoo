@@ -34,6 +34,7 @@ class ProfileTests(unittest.TestCase):
         profile.validate_svg(svg)
         self.assertEqual(svg.count(' contributions</title>'),365)
         self.assertIn('<animateMotion',svg)
+        self.assertIn(data['login'], svg)
         self.assertNotIn('<script',svg)
         self.assertIn(f"{data['calendar']['totalContributions']:,} contributions",svg)
 

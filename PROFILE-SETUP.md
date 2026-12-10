@@ -1,6 +1,6 @@
 # Automatic GitHub profile
 
-The `Update GitHub profile` Actions workflow refreshes the statistics and Pac-Man contribution calendar at minute 17 of every hour (GitHub scheduling may delay runs). It also runs after changes to `tools/` or its workflow, or manually through Actions → Update GitHub profile → Run workflow.
+The `Update GitHub profile` workflow refreshes statistics and the Pac-Man calendar for the repository owner. It runs on pushes to this profile repository’s `main`, every 15 minutes on a staggered schedule, manually from Actions, or via an authenticated `refresh-profile` repository dispatch.
 
 The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or external service is required. The token has repository contents-write permission so it can update only the generated assets it stages. No credentials are stored in the artwork or source.
 
@@ -10,11 +10,11 @@ The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or externa
 - Owned public repositories excluding forks, their stars, and followers.
 - Daily contribution squares and the SVG Pac-Man animation.
 
-The programming languages and biography are manually supplied profile information, not inferred usage statistics. To change these, edit `assets/diego-profile.svg` and the biography in `README.md`.
+The programming languages and biography are manually supplied profile information, not inferred usage statistics. To change these, edit `assets/diego-profile.svg`, re-export it to `assets/diego-profile.png`, and update the biography in `README.md`.
 
 The workflow uses the contribution data visible to its token. Private activity may differ from the count seen when signed into your account. It never fetches or publishes private repository names or code. Local commits do not appear until pushed, and GitHub's contribution eligibility and processing rules still apply.
 
-This is scheduled refresh, not a webhook on every repository you contribute to. Updates elsewhere appear after GitHub processes them and the next workflow runs. GitHub may cache README images briefly. Bot-generated commits do not re-trigger this workflow. If data has not changed, it makes no commit.
+Activity in other repositories is picked up on the scheduled refresh. Updates elsewhere appear after GitHub processes them and the next workflow runs. GitHub may cache README images briefly. Bot-generated commits do not re-trigger this workflow. If data has not changed, it makes no commit.
 
 ## If an update fails
 
