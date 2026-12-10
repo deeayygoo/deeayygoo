@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="294" viewBox="0 0 1080 294" role="img" aria-labelledby="title desc">
-<title id="title">Diego’s animated contribution calendar</title><desc id="desc">30 contributions in the last year. Pac-Man travels through the real contribution calendar. Colours show contribution levels; the animation repeats.</desc>
+<title id="title">Diego’s animated contribution calendar</title><desc id="desc">31 contributions in the last year. Pac-Man travels through the real contribution calendar. Colours show contribution levels; the animation repeats.</desc>
 <rect x=".5" y=".5" width="1079" height="293" rx="16" fill="#0d1117" stroke="#30363d"/>
 <g font-family="DejaVu Sans Mono,Consolas,monospace">
-<text x="26" y="35" font-size="17" fill="#c9d1d9" >30 contributions in the last year</text>
+<text x="26" y="35" font-size="17" fill="#c9d1d9" >31 contributions in the last year</text>
 <text x="26" y="59" font-size="12" fill="#8b949e" >deeayygoo  /  contribution arcade</text>
 <text x="63" y="89" font-size="11" fill="#8b949e" >Dec</text>
 <text x="135" y="89" font-size="11" fill="#8b949e" >Jan</text>
@@ -89,7 +89,7 @@
 <rect x="225" y="105" width="13" height="13" rx="3" fill="#202832"><title>2026-02-08: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.223125;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="243" y="105" width="13" height="13" rx="3" fill="#202832"><title>2026-02-15: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.225489;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="243" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-02-16: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.227853;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="243" y="141" width="13" height="13" rx="3" fill="#3c4b30"><title>2026-02-17: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.230217;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="243" y="141" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-02-17: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.230217;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="243" y="159" width="13" height="13" rx="3" fill="#202832"><title>2026-02-18: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.232582;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="243" y="177" width="13" height="13" rx="3" fill="#202832"><title>2026-02-19: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.234946;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="243" y="195" width="13" height="13" rx="3" fill="#202832"><title>2026-02-20: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.237310;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
@@ -350,15 +350,15 @@
 <rect x="909" y="195" width="13" height="13" rx="3" fill="#202832"><title>2026-11-06: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.840163;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="909" y="177" width="13" height="13" rx="3" fill="#202832"><title>2026-11-05: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.842527;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="909" y="159" width="13" height="13" rx="3" fill="#202832"><title>2026-11-04: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.844891;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="909" y="141" width="13" height="13" rx="3" fill="#3c4b30"><title>2026-11-03: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.847255;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="909" y="141" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-11-03: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.847255;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="909" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-11-02: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.849620;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="909" y="105" width="13" height="13" rx="3" fill="#202832"><title>2026-11-01: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.851984;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="927" y="105" width="13" height="13" rx="3" fill="#202832"><title>2026-11-08: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.854348;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="927" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-11-09: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.856712;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="927" y="141" width="13" height="13" rx="3" fill="#202832"><title>2026-11-10: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.859076;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="927" y="159" width="13" height="13" rx="3" fill="#647d3b"><title>2026-11-11: 5 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.861440;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="927" y="159" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-11-11: 5 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.861440;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="927" y="177" width="13" height="13" rx="3" fill="#202832"><title>2026-11-12: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.863804;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="927" y="195" width="13" height="13" rx="3" fill="#3c4b30"><title>2026-11-13: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.866168;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="927" y="195" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-11-13: 2 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.866168;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="927" y="213" width="13" height="13" rx="3" fill="#202832"><title>2026-11-14: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.868533;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="945" y="213" width="13" height="13" rx="3" fill="#202832"><title>2026-11-21: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.870897;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="945" y="195" width="13" height="13" rx="3" fill="#202832"><title>2026-11-20: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.873261;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
@@ -366,7 +366,7 @@
 <rect x="945" y="159" width="13" height="13" rx="3" fill="#202832"><title>2026-11-18: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.877989;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="945" y="141" width="13" height="13" rx="3" fill="#202832"><title>2026-11-17: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.880353;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="945" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-11-16: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.882717;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="945" y="105" width="13" height="13" rx="3" fill="#647d3b"><title>2026-11-15: 5 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.885082;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="945" y="105" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-11-15: 5 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.885082;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="963" y="105" width="13" height="13" rx="3" fill="#202832"><title>2026-11-22: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.887446;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="963" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-11-23: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.889810;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="963" y="141" width="13" height="13" rx="3" fill="#202832"><title>2026-11-24: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.892174;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
@@ -385,7 +385,7 @@
 <rect x="999" y="123" width="13" height="13" rx="3" fill="#202832"><title>2026-12-07: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.922908;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="999" y="141" width="13" height="13" rx="3" fill="#202832"><title>2026-12-08: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.925272;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <rect x="999" y="159" width="13" height="13" rx="3" fill="#202832"><title>2026-12-09: 0 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.927636;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
-<rect x="999" y="177" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-12-10: 14 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.930000;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
+<rect x="999" y="177" width="13" height="13" rx="3" fill="#e9b44c"><title>2026-12-10: 15 contributions</title><animate attributeName="opacity" values="1;0.17;1" keyTimes="0;0.930000;1" dur="34s" calcMode="discrete" repeatCount="indefinite"/></rect>
 <text x="26" y="133" font-size="10" fill="#8b949e" >Mon</text>
 <text x="26" y="169" font-size="10" fill="#8b949e" >Wed</text>
 <text x="26" y="205" font-size="10" fill="#8b949e" >Fri</text>
