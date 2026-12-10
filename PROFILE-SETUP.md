@@ -1,6 +1,6 @@
 # Automatic GitHub profile
 
-The `Update GitHub profile` workflow refreshes statistics and the Pac-Man calendar for the repository owner. It runs on pushes to this profile repository’s `main`, every 15 minutes on a staggered schedule, manually from Actions, or via an authenticated `refresh-profile` repository dispatch.
+The `Update GitHub profile` workflow refreshes statistics and the OLIVE Pip calendar for the repository owner. It runs on pushes to this profile repository’s `main`, every 15 minutes on a staggered schedule, manually from Actions, or via an authenticated `refresh-profile` repository dispatch.
 
 The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or external service is required. The token has repository contents-write permission so it can update only the generated assets it stages. No credentials are stored in the artwork or source.
 
@@ -8,7 +8,7 @@ The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or externa
 
 - Contributions, attributed commits and pull requests over the last year.
 - Owned public repositories excluding forks, their stars, and followers.
-- Daily contribution squares and the SVG Pac-Man animation.
+- Daily contribution squares and the SVG Pip animation.
 
 The programming languages and biography are manually supplied profile information, not inferred usage statistics. To change these, edit `assets/diego-profile.svg`, re-export it to `assets/diego-profile-olive.png`, and update the biography in `README.md`.
 

@@ -13,7 +13,7 @@
   <img src="assets/github-stats.svg" alt="Diego's automatically updated GitHub statistics" width="100%" />
 </p>
 <p align="center">
-  <img src="assets/contributions.svg" alt="Animated calendar of Diego's real GitHub contributions" width="100%" />
+  <img src="assets/contributions.svg?v=olive-pip" alt="OLIVE Pip hopping across Diego’s GitHub contribution calendar" width="100%" />
 </p>
 
 ### Contact

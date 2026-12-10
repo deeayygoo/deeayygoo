@@ -33,7 +33,9 @@ class ProfileTests(unittest.TestCase):
         svg=profile.calendar_svg(data)
         profile.validate_svg(svg)
         self.assertEqual(svg.count(' contributions</title>'),365)
-        self.assertIn('<animateMotion',svg)
+        self.assertIn('@keyframes w{', svg)
+        self.assertIn('prefers-reduced-motion:reduce', svg)
+        self.assertIn('href="#pip"', svg)
         self.assertIn(data['login'], svg)
         self.assertNotIn('<script',svg)
         self.assertIn(f"{data['calendar']['totalContributions']:,} contributions",svg)
@@ -49,7 +51,14 @@ class ProfileTests(unittest.TestCase):
                 day.update(contributionCount=0,contributionLevel='NONE')
         data['calendar']['totalContributions']=0
         profile.validate_profile(data)
-        profile.validate_svg(profile.calendar_svg(data))
+        svg=profile.calendar_svg(data)
+        profile.validate_svg(svg)
+        self.assertNotIn('class="g"', svg)
+
+    def test_pip_intensity_distinguishes_sparse_activity(self):
+        self.assertEqual(profile.day_level(0, 0), 0)
+        quiet, normal, busiest = (profile.day_level(count, 15) for count in (1, 4, 15))
+        self.assertTrue(0 < quiet < normal < busiest == 4)
 
     def test_bad_data_preserves_existing_artwork(self):
         with tempfile.TemporaryDirectory() as tmp:
