@@ -10,7 +10,7 @@ The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or externa
 - Owned public repositories excluding forks, their stars, and followers.
 - Daily contribution squares and the SVG Pac-Man animation.
 
-The programming languages and biography are manually supplied profile information, not inferred usage statistics. To change these, edit `assets/diego-profile.svg`, re-export it to `assets/diego-profile.png`, and update the biography in `README.md`.
+The programming languages and biography are manually supplied profile information, not inferred usage statistics. To change these, edit `assets/diego-profile.svg`, re-export it to `assets/diego-profile-olive.png`, and update the biography in `README.md`.
 
 The workflow uses the contribution data visible to its token. Private activity may differ from the count seen when signed into your account. It never fetches or publishes private repository names or code. Local commits do not appear until pushed, and GitHub's contribution eligibility and processing rules still apply.
 

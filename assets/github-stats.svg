@@ -2,7 +2,7 @@
 <title id="title">Diego’s live GitHub statistics</title><desc id="desc">Real GitHub activity. Contribution, commit and pull request counts cover the last year. Repository and star counts cover owned public repositories excluding forks.</desc>
 <rect x=".5" y=".5" width="1079" height="207" rx="16" fill="#0d1117" stroke="#30363d"/>
 <g font-family="DejaVu Sans Mono,Consolas,monospace">
-<text x="26" y="34" font-size="14" fill="#e9b44c" >GITHUB / LIVE STATS</text>
+<text x="26" y="34" font-size="14" fill="#3e7dff" >GITHUB / LIVE STATS</text>
 <text x="26" y="92" font-size="30" fill="#b6d8ef" >7</text>
 <text x="26" y="122" font-size="12" fill="#8b949e" >CONTRIBUTIONS</text>
 <text x="202" y="92" font-size="30" fill="#b6d8ef" >6</text>

@@ -1,6 +1,6 @@
-<!-- The portrait is a PNG for browser compatibility. The buttons use clickable SVG images. -->
+<!-- The animated Olive banner uses PNG for browser compatibility. The buttons use clickable SVG images. -->
 <p align="center">
-  <img src="assets/diego-profile.png" alt="Diego De Oliveira — ASCII developer profile" width="100%" />
+  <img src="assets/diego-profile-olive.png" alt="Diego De Oliveira — developer terminal with an animated pixel Olive" width="100%" />
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
 | Email | Write in your browser |
 | :--- | :--- |
 | `diegodeoliveira10@icloud.com` | [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=diegodeoliveira10%40icloud.com) · [Outlook](https://outlook.live.com/mail/0/deeplink/compose?to=diegodeoliveira10%40icloud.com) · [Email app](mailto:diegodeoliveira10@icloud.com) |
-| `ST10473732@myemeris.edu.za` | [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=ST10473732%40myemeris.edu.za) · [Outlook](https://outlook.live.com/mail/0/deeplink/compose?to=ST10473732%40myemeris.edu.za) · [Email app](mailto:ST10473732@myemeris.edu.za) |
+| `di3godeoliveira10@gmail.com` | [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=di3godeoliveira10%40gmail.com) · [Outlook](https://outlook.live.com/mail/0/deeplink/compose?to=di3godeoliveira10%40gmail.com) · [Email app](mailto:di3godeoliveira10@gmail.com) |
 | `dmdeoliveira@proton.me` | [Gmail](https://mail.google.com/mail/?view=cm&fs=1&to=dmdeoliveira%40proton.me) · [Outlook](https://outlook.live.com/mail/0/deeplink/compose?to=dmdeoliveira%40proton.me) · [Email app](mailto:dmdeoliveira@proton.me) |
 
 Choose the email service you use, or copy an address into your preferred email app.

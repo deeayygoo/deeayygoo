@@ -38,6 +38,10 @@ class ProfileTests(unittest.TestCase):
         self.assertNotIn('<script',svg)
         self.assertIn(f"{data['calendar']['totalContributions']:,} contributions",svg)
 
+    def test_stats_heading_uses_electric_blue(self):
+        svg=profile.stats_svg(fixture())
+        self.assertIn('fill="#3e7dff" >GITHUB / LIVE STATS', svg)
+
     def test_zero_activity_renders(self):
         data=fixture()
         for week in data['calendar']['weeks']:

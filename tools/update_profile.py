@@ -129,7 +129,7 @@ def svg_start(height, title, desc):
 
 def stats_svg(data):
     s = svg_start(208, 'Diego’s live GitHub statistics', 'Real GitHub activity. Contribution, commit and pull request counts cover the last year. Repository and star counts cover owned public repositories excluding forks.')
-    s += [text(26, 34, 'GITHUB / LIVE STATS', 14, '#e9b44c')]
+    s += [text(26, 34, 'GITHUB / LIVE STATS', 14, '#3e7dff')]
     values = [('CONTRIBUTIONS', data['calendar']['totalContributions']), ('COMMITS', data['commits']),
               ('PULL REQUESTS', data['pull_requests']), ('PUBLIC REPOS', data['public_repos']),
               ('STARS', data['stars']), ('FOLLOWERS', data['followers'])]
