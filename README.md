@@ -1,11 +1,11 @@
 <!-- The animated Olive banner uses PNG for browser compatibility. The buttons use clickable SVG images. -->
 <p align="center">
-  <img src="assets/diego-profile-olive.png" alt="Diego De Oliveira — developer terminal with an animated pixel Olive" width="100%" />
+  <img src="assets/diego-profile-olive.png?v=2" alt="Diego De Oliveira — developer terminal with an animated pixel Olive" width="100%" />
 </p>
 
 <p align="center">
   <a href="https://github.com/ST10473732-DIEGO?tab=repositories"><img src="assets/button-projects.svg" alt="PROJECTS" width="32%" /></a>
-  <a href="https://github.com/ST10473732-DIEGO/get-olive"><img src="assets/button-olive.svg" alt="OLIVE" width="32%" /></a>
+  <a href="https://github.com/ST10473732-DIEGO/get-olive"><img src="assets/button-olive.svg?v=2" alt="OLIVE" width="32%" /></a>
   <a href="#contact"><img src="assets/button-email.svg" alt="EMAIL" width="32%" /></a>
 </p>
 
