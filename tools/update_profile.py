@@ -18,7 +18,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
-OWNER = 'ST10473732-DIEGO'
+OWNER = 'deeayygoo'
 QUERY = '''query Profile($login: String!, $cursor: String) {
   user(login: $login) {
     login followers { totalCount }
@@ -137,14 +137,14 @@ def stats_svg(data):
         x = 26 + i * 176
         s += [text(x, 92, f'{value:,}', 30, '#b6d8ef'), text(x, 122, label, 12, '#8b949e')]
     s += [text(26, 160, 'Activity: last year  /  Repos & stars: owned public, excluding forks', 12, '#8b949e'),
-          text(26, 185, 'Refreshes hourly from GitHub', 12, '#8b949e'), '</g></svg>']
+          text(26, 185, 'Refreshes regularly from GitHub', 12, '#8b949e'), '</g></svg>']
     return '\n'.join(s)
 
 def calendar_svg(data):
     cal = data['calendar']
     daily_total = sum(day['contributionCount'] for week in cal['weeks']
                       for day in week['contributionDays'])
-    calendar_note = 'ST10473732-DIEGO  /  contribution arcade'
+    calendar_note = f"{data.get('login', OWNER)}  /  contribution arcade"
     if daily_total != cal['totalContributions']:
         calendar_note = (f'Daily squares: {daily_total:,} contributions / '
                          f'GitHub-reported total: {cal["totalContributions"]:,}')
