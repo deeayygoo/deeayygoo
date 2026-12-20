@@ -1,6 +1,6 @@
 # Automatic GitHub profile
 
-The `Update GitHub profile` workflow refreshes statistics and the OLIVE Pip calendar for the repository owner. It runs on pushes to this profile repository’s `main`, every 15 minutes on a staggered schedule, manually from Actions, or via an authenticated `refresh-profile` repository dispatch.
+The `Update GitHub profile` workflow refreshes statistics and the OLIVE Pip calendar for the repository owner. It runs on pushes to this profile repository’s `main`, every six hours (00:19, 06:19, 12:19 and 18:19 UTC), manually from Actions, or via an authenticated `refresh-profile` repository dispatch.
 
 The workflow uses GitHub's built-in `GITHUB_TOKEN`. No personal token or external service is required. The token has repository contents-write permission so it can update only the generated assets it stages. No credentials are stored in the artwork or source.
 
